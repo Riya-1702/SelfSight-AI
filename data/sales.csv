@@ -1,0 +1,181 @@
+date,product,units_sold
+2026-10-15,Water Bottle,30
+2026-10-16,Water Bottle,21
+2026-10-17,Water Bottle,20
+2026-10-18,Water Bottle,24
+2026-10-19,Water Bottle,23
+2026-10-20,Water Bottle,23
+2026-10-21,Water Bottle,22
+2026-10-22,Water Bottle,21
+2026-10-23,Water Bottle,30
+2026-10-24,Water Bottle,28
+2026-10-25,Water Bottle,22
+2026-10-26,Water Bottle,30
+2026-10-27,Water Bottle,27
+2026-10-28,Water Bottle,21
+2026-10-29,Water Bottle,21
+2026-10-30,Water Bottle,22
+2026-10-31,Water Bottle,24
+2026-11-01,Water Bottle,24
+2026-11-02,Water Bottle,29
+2026-11-03,Water Bottle,30
+2026-11-04,Water Bottle,22
+2026-11-05,Water Bottle,30
+2026-11-06,Water Bottle,25
+2026-11-07,Water Bottle,32
+2026-11-08,Water Bottle,30
+2026-11-09,Water Bottle,28
+2026-11-10,Water Bottle,25
+2026-11-11,Water Bottle,29
+2026-11-12,Water Bottle,31
+2026-11-13,Water Bottle,26
+2026-10-15,Cup,13
+2026-10-16,Cup,15
+2026-10-17,Cup,19
+2026-10-18,Cup,18
+2026-10-19,Cup,17
+2026-10-20,Cup,15
+2026-10-21,Cup,16
+2026-10-22,Cup,18
+2026-10-23,Cup,14
+2026-10-24,Cup,14
+2026-10-25,Cup,20
+2026-10-26,Cup,15
+2026-10-27,Cup,19
+2026-10-28,Cup,19
+2026-10-29,Cup,23
+2026-10-30,Cup,18
+2026-10-31,Cup,14
+2026-11-01,Cup,21
+2026-11-02,Cup,22
+2026-11-03,Cup,15
+2026-11-04,Cup,21
+2026-11-05,Cup,16
+2026-11-06,Cup,23
+2026-11-07,Cup,19
+2026-11-08,Cup,25
+2026-11-09,Cup,24
+2026-11-10,Cup,20
+2026-11-11,Cup,24
+2026-11-12,Cup,18
+2026-11-13,Cup,16
+2026-10-15,Apple,25
+2026-10-16,Apple,35
+2026-10-17,Apple,28
+2026-10-18,Apple,29
+2026-10-19,Apple,26
+2026-10-20,Apple,28
+2026-10-21,Apple,26
+2026-10-22,Apple,31
+2026-10-23,Apple,29
+2026-10-24,Apple,32
+2026-10-25,Apple,36
+2026-10-26,Apple,31
+2026-10-27,Apple,28
+2026-10-28,Apple,31
+2026-10-29,Apple,31
+2026-10-30,Apple,29
+2026-10-31,Apple,36
+2026-11-01,Apple,30
+2026-11-02,Apple,36
+2026-11-03,Apple,36
+2026-11-04,Apple,28
+2026-11-05,Apple,36
+2026-11-06,Apple,37
+2026-11-07,Apple,29
+2026-11-08,Apple,35
+2026-11-09,Apple,30
+2026-11-10,Apple,29
+2026-11-11,Apple,34
+2026-11-12,Apple,33
+2026-11-13,Apple,31
+2026-10-15,Banana,33
+2026-10-16,Banana,31
+2026-10-17,Banana,26
+2026-10-18,Banana,33
+2026-10-19,Banana,28
+2026-10-20,Banana,23
+2026-10-21,Banana,26
+2026-10-22,Banana,23
+2026-10-23,Banana,28
+2026-10-24,Banana,29
+2026-10-25,Banana,28
+2026-10-26,Banana,25
+2026-10-27,Banana,27
+2026-10-28,Banana,33
+2026-10-29,Banana,29
+2026-10-30,Banana,27
+2026-10-31,Banana,34
+2026-11-01,Banana,31
+2026-11-02,Banana,30
+2026-11-03,Banana,34
+2026-11-04,Banana,32
+2026-11-05,Banana,27
+2026-11-06,Banana,29
+2026-11-07,Banana,27
+2026-11-08,Banana,28
+2026-11-09,Banana,33
+2026-11-10,Banana,33
+2026-11-11,Banana,29
+2026-11-12,Banana,34
+2026-11-13,Banana,31
+2026-10-15,Orange,24
+2026-10-16,Orange,21
+2026-10-17,Orange,20
+2026-10-18,Orange,18
+2026-10-19,Orange,17
+2026-10-20,Orange,23
+2026-10-21,Orange,22
+2026-10-22,Orange,16
+2026-10-23,Orange,15
+2026-10-24,Orange,16
+2026-10-25,Orange,18
+2026-10-26,Orange,26
+2026-10-27,Orange,18
+2026-10-28,Orange,26
+2026-10-29,Orange,22
+2026-10-30,Orange,25
+2026-10-31,Orange,17
+2026-11-01,Orange,22
+2026-11-02,Orange,22
+2026-11-03,Orange,25
+2026-11-04,Orange,24
+2026-11-05,Orange,25
+2026-11-06,Orange,21
+2026-11-07,Orange,25
+2026-11-08,Orange,17
+2026-11-09,Orange,27
+2026-11-10,Orange,18
+2026-11-11,Orange,27
+2026-11-12,Orange,25
+2026-11-13,Orange,21
+2026-10-15,Broccoli,17
+2026-10-16,Broccoli,12
+2026-10-17,Broccoli,8
+2026-10-18,Broccoli,11
+2026-10-19,Broccoli,13
+2026-10-20,Broccoli,9
+2026-10-21,Broccoli,14
+2026-10-22,Broccoli,7
+2026-10-23,Broccoli,11
+2026-10-24,Broccoli,15
+2026-10-25,Broccoli,10
+2026-10-26,Broccoli,16
+2026-10-27,Broccoli,9
+2026-10-28,Broccoli,18
+2026-10-29,Broccoli,12
+2026-10-30,Broccoli,18
+2026-10-31,Broccoli,16
+2026-11-01,Broccoli,17
+2026-11-02,Broccoli,11
+2026-11-03,Broccoli,10
+2026-11-04,Broccoli,14
+2026-11-05,Broccoli,11
+2026-11-06,Broccoli,17
+2026-11-07,Broccoli,17
+2026-11-08,Broccoli,9
+2026-11-09,Broccoli,18
+2026-11-10,Broccoli,14
+2026-11-11,Broccoli,16
+2026-11-12,Broccoli,9
+2026-11-13,Broccoli,10

@@ -1,0 +1,13 @@
+
+ultralytics
+opencv-python
+numpy
+pandas
+Pillow
+streamlit
+matplotlib
+seaborn
+scikit-learn
+xgboost
+plotly
+openpyxl
